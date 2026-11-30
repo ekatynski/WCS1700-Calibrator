@@ -2,6 +2,9 @@
 WCS1700_Calibrator-backups/
 *.kicad_sch-bak
 
+# Ignore history files
+.history/
+
 # Ignore gerber files
 gbr/
 
