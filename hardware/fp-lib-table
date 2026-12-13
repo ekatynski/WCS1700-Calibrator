@@ -1,5 +1,6 @@
 (fp_lib_table
-  (version 7)
-  (lib (name "Sensor_Hall_Effect")(type "KiCad")(uri "${KIPRJMOD}/lib/Sensor_Hall_Effect.pretty")(options "")(descr ""))
-  (lib (name "connector")(type "KiCad")(uri "${KIPRJMOD}/lib/connector.pretty")(options "")(descr ""))
+	(version 7)
+	(lib (name "Sensor_Hall_Effect") (type "KiCad") (uri "${KIPRJMOD}/lib/Sensor_Hall_Effect.pretty") (options "") (descr ""))
+	(lib (name "connector") (type "KiCad") (uri "${KIPRJMOD}/lib/connector.pretty") (options "") (descr ""))
+	(lib (name "Teensy") (type "KiCad") (uri "${KIPRJMOD}/lib/Teensy.pretty") (options "") (descr ""))
 )

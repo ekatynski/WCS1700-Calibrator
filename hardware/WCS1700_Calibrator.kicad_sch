@@ -21129,7 +21129,7 @@
 				)
 			)
 		)
-		(property "Footprint" "teensy:Teensy41"
+		(property "Footprint" "Teensy:Teensy41"
 			(at 353.06 87.63 0)
 			(hide yes)
 			(show_name no)
