@@ -1537,6 +1537,16 @@
 		)
 		(uuid "f0151115-94f5-475b-8500-ee903a004506")
 	)
+	(label "5V_REF"
+		(at 147.32 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "138376b6-ac5c-422a-b9a4-a82fc64e7a0c")
+	)
 	(hierarchical_label "VOUT"
 		(shape output)
 		(at 167.64 101.6 0)
