@@ -9138,7 +9138,7 @@
 		(uuid "d161bfb2-759f-4db1-8b66-a2c7e48a1f18")
 	)
 	(junction
-		(at 88.9 177.8)
+		(at 78.74 177.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d41dd825-426c-4ff4-8658-a9df423f7392")
@@ -10110,7 +10110,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 185.42) (xy 111.76 185.42)
+			(xy 78.74 185.42) (xy 111.76 185.42)
 		)
 		(stroke
 			(width 0)
@@ -10270,7 +10270,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 177.8) (xy 78.74 177.8)
+			(xy 78.74 177.8) (xy 91.44 177.8)
 		)
 		(stroke
 			(width 0)
@@ -10840,7 +10840,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 177.8) (xy 88.9 185.42)
+			(xy 78.74 177.8) (xy 78.74 185.42)
 		)
 		(stroke
 			(width 0)
@@ -11717,16 +11717,6 @@
 			(type default)
 		)
 		(uuid "b2f584e8-49d5-4376-b68d-5c65f3ef6d18")
-	)
-	(wire
-		(pts
-			(xy 88.9 177.8) (xy 91.44 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3bca94b-1aa3-4f0a-992f-f0198e3ce94c")
 	)
 	(wire
 		(pts
@@ -13120,7 +13110,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00013e94-2282-4c11-8cfc-ae4c66ec953c")
-		(property "Reference" "R9"
+		(property "Reference" "R17"
 			(at 126.746 181.864 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13183,7 +13173,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R9")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -13201,7 +13191,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "07d72487-776b-4e61-91b8-ddfe2039ec3c")
-		(property "Reference" "R16"
+		(property "Reference" "R26"
 			(at 233.68 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13264,7 +13254,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R16")
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -13283,7 +13273,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0960718a-40d7-4c00-ae19-e9599a4f2a03")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR018"
 			(at 81.28 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -13342,7 +13332,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR017")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -13360,7 +13350,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0c1ac732-a0fb-4479-82f6-6472589f9610")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR022"
 			(at 111.76 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -13419,7 +13409,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR021")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -13437,7 +13427,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0cf34f9f-1d1a-4148-896a-226adca269df")
-		(property "Reference" "D3"
+		(property "Reference" "D2"
 			(at 64.77 227.6475 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13500,7 +13490,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "D3")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -13770,7 +13760,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "104a4b26-6c4b-4c76-8d99-bf2ec344a619")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR014"
 			(at 63.5 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -13829,7 +13819,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR015")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -13847,7 +13837,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "10745cf2-cd14-4b70-9974-bff7a5cc58aa")
-		(property "Reference" "R30"
+		(property "Reference" "R10"
 			(at 78.994 163.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13910,7 +13900,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R30")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -13927,7 +13917,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "13cafb5c-51ff-44dd-829a-aa8bd55c7421")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR035"
 			(at 187.96 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -13986,7 +13976,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR031")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -14096,7 +14086,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a413cde-7d78-492f-b71e-9c02c1dedfb6")
-		(property "Reference" "#FLG05"
+		(property "Reference" "#FLG02"
 			(at 185.42 267.335 0)
 			(hide yes)
 			(show_name no)
@@ -14156,7 +14146,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#FLG05")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -14271,7 +14261,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "246c85f8-2d04-481a-90f6-987a0f99b4f2")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR049"
 			(at 227.33 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -14330,7 +14320,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR046")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -14427,7 +14417,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "269f94bd-cf21-4aaf-a1c5-08383a68b8c8")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR041"
 			(at 208.28 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -14486,7 +14476,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR054")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -14585,7 +14575,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "275e1641-eaba-42a3-923f-96e79927857b")
-		(property "Reference" "U10"
+		(property "Reference" "U8"
 			(at 195.58 208.026 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14655,7 +14645,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "U10")
+					(reference "U8")
 					(unit 1)
 				)
 			)
@@ -14855,7 +14845,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a1348b8-1fa3-40ae-bfbe-885f9a9c3cec")
-		(property "Reference" "R24"
+		(property "Reference" "R34"
 			(at 344.678 219.075 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14918,7 +14908,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R24")
+					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -15103,7 +15093,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2e3dad11-9b8e-4f65-af36-cf1c57edd585")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR019"
 			(at 81.28 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -15162,7 +15152,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR018")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -15180,7 +15170,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e6da956-1aa2-48d3-a143-dfff970abbab")
-		(property "Reference" "U7"
+		(property "Reference" "U9"
 			(at 203.2 128.016 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15250,7 +15240,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "U7")
+					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -15275,7 +15265,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2eaadc43-7818-4820-9aba-84dc7bc8c2e2")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR051"
 			(at 251.46 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -15334,7 +15324,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR036")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -15352,7 +15342,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2fe94179-379f-451a-8f31-373cacb433ba")
-		(property "Reference" "R15"
+		(property "Reference" "R23"
 			(at 211.836 103.124 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15415,7 +15405,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R15")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -15433,7 +15423,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "316384fe-6900-4bce-b452-0e6cc300429e")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG03"
 			(at 196.85 271.145 0)
 			(hide yes)
 			(show_name no)
@@ -15493,7 +15483,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#FLG02")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -15510,7 +15500,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "31ee2cc7-7afd-4812-a8a3-784c4e56e3ca")
-		(property "Reference" "R23"
+		(property "Reference" "R33"
 			(at 344.678 189.865 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15573,7 +15563,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R23")
+					(reference "R33")
 					(unit 1)
 				)
 			)
@@ -15678,7 +15668,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "36e0a3be-43ff-432f-8836-a34ba127b8a8")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR060"
 			(at 335.28 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -15737,7 +15727,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR057")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -15754,7 +15744,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a7fc301-3650-4863-9bba-4916d7bb8086")
-		(property "Reference" "R2"
+		(property "Reference" "R4"
 			(at 54.61 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15817,7 +15807,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R2")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -15835,7 +15825,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3addd001-1d71-4bdf-aae9-91a1334377d7")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR058"
 			(at 292.1 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -15894,7 +15884,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR051")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -15993,7 +15983,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3c34ad6d-30c3-43cf-a501-d09e98f7ef59")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR048"
 			(at 227.33 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -16052,7 +16042,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR045")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -16070,7 +16060,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e82a7e3-4180-4f4c-92a4-2daea07f615d")
-		(property "Reference" "R14"
+		(property "Reference" "R22"
 			(at 211.836 94.234 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16133,7 +16123,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R14")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -16151,7 +16141,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3f694022-60cf-42f9-90e6-cc2a81b52776")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR059"
 			(at 327.66 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -16210,7 +16200,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR056")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -16228,7 +16218,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3fc7e3e7-08d9-4c49-9e9c-ed7b2ad2115a")
-		(property "Reference" "R6"
+		(property "Reference" "R9"
 			(at 78.74 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16291,7 +16281,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R6")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -16309,7 +16299,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "41e5ddee-0ce7-4e27-92f9-36dc8f59cc54")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR030"
 			(at 132.08 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -16368,7 +16358,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR029")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -16386,7 +16376,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "420328cd-6f1f-46ca-ac28-cddc7e013a52")
-		(property "Reference" "R4"
+		(property "Reference" "R7"
 			(at 78.74 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16449,7 +16439,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R4")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -16467,7 +16457,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "43156315-05b2-44a6-a276-bf4885ec49f3")
-		(property "Reference" "#PWR096"
+		(property "Reference" "#PWR016"
 			(at 66.04 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -16526,7 +16516,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR096")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -16621,7 +16611,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "47817762-19f7-4fce-bd31-2f8bb2613b49")
-		(property "Reference" "R7"
+		(property "Reference" "R15"
 			(at 80.01 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16684,7 +16674,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R7")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -16783,7 +16773,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "48b4af2f-00d9-4586-992f-1b0a6e5b6809")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR013"
 			(at 60.96 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -16842,7 +16832,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR014")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -16860,7 +16850,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "49d2ec29-fa46-4228-8a83-5f91abe49ffb")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR061"
 			(at 335.28 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -16919,7 +16909,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR058")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -17015,7 +17005,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "50baa8be-4f37-4abc-91b7-66b1bbd20f24")
-		(property "Reference" "U8"
+		(property "Reference" "U7"
 			(at 195.58 150.876 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17085,7 +17075,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "U8")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -17109,7 +17099,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "52357843-c8a3-4697-8d19-2894888d2f10")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR024"
 			(at 111.76 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -17168,7 +17158,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR023")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -17262,7 +17252,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "563c4fb1-a9cd-448e-b2a9-540818e78d78")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR032"
 			(at 173.99 274.32 0)
 			(hide yes)
 			(show_name no)
@@ -17321,7 +17311,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR064")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -17339,7 +17329,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5bcb0393-032b-4f8a-93e0-d90dfab1f320")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR064"
 			(at 351.79 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -17398,7 +17388,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR037")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -17574,7 +17564,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5eb017e1-1830-43dd-9237-8e34d3e216da")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR055"
 			(at 288.29 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -17633,7 +17623,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR052")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -17651,7 +17641,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5ecde3ff-9c0c-4771-9659-b1660ab5166b")
-		(property "Reference" "C8"
+		(property "Reference" "C7"
 			(at 123.19 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17714,7 +17704,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "C8")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -17812,7 +17802,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "632a51cb-1414-484f-b36e-729ec195017c")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR050"
 			(at 238.76 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -17871,7 +17861,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR065")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -17888,7 +17878,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63edd95b-fe00-4769-9841-0025c4db52c0")
-		(property "Reference" "#FLG04"
+		(property "Reference" "#FLG05"
 			(at 222.25 267.335 0)
 			(hide yes)
 			(show_name no)
@@ -17948,7 +17938,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#FLG04")
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -18045,7 +18035,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "666c7ea5-7387-466e-b746-e0d9724e3e73")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR040"
 			(at 208.28 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -18104,7 +18094,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR053")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -18209,7 +18199,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "691d8b77-21a6-4e7d-8c15-05a2c72db2b4")
-		(property "Reference" "R8"
+		(property "Reference" "R16"
 			(at 126.746 85.344 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18272,7 +18262,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R8")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -18291,7 +18281,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "69748f4f-690f-421b-b85f-86d2e78083e6")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR070"
 			(at 394.97 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -18350,7 +18340,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR071")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -18832,7 +18822,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "72961016-544d-46ef-b5c0-a97612a500b8")
-		(property "Reference" "U9"
+		(property "Reference" "U10"
 			(at 203.2 185.166 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18902,7 +18892,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "U9")
+					(reference "U10")
 					(unit 1)
 				)
 			)
@@ -18926,7 +18916,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "729a7366-64e5-4353-b502-90a535294ee6")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR066"
 			(at 351.79 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -18985,7 +18975,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR042")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -19257,7 +19247,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "75f3c6c2-952e-4c35-bf29-a79ab2a7d7de")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR045"
 			(at 215.9 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -19316,7 +19306,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR061")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -19333,7 +19323,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "76887237-796e-495f-b43a-4d29a0f80f5e")
-		(property "Reference" "R19"
+		(property "Reference" "R29"
 			(at 328.93 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19396,7 +19386,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R19")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -19414,7 +19404,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "76ef07cc-9a10-4e23-bde0-7291dca607f1")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR063"
 			(at 335.28 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -19473,7 +19463,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR060")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -19492,7 +19482,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "78b26ae3-ba8a-4794-84d2-2b1741f3ebfa")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR031"
 			(at 163.83 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -19551,7 +19541,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR063")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -19769,7 +19759,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7acb8adc-071c-4489-8751-c903ba7d7eaf")
-		(property "Reference" "D2"
+		(property "Reference" "D3"
 			(at 58.42 257.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19830,7 +19820,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "D2")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -19947,7 +19937,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7cb20d64-327f-4ec4-aeaa-0e26a9d5f7bf")
-		(property "Reference" "R32"
+		(property "Reference" "R12"
 			(at 78.994 168.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20010,7 +20000,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R32")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -20109,7 +20099,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "804e5e2a-7ad0-4724-9fea-47f125e153f2")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR036"
 			(at 190.5 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -20168,7 +20158,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR032")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -20185,7 +20175,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "811c682a-b6a1-4de6-8dea-7e253fdb19ba")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR034"
 			(at 185.42 274.32 0)
 			(hide yes)
 			(show_name no)
@@ -20244,7 +20234,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR062")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -20262,7 +20252,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8311147d-6158-487a-a2a5-4de1c0803e39")
-		(property "Reference" "R5"
+		(property "Reference" "R8"
 			(at 83.82 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20325,7 +20315,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R5")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -20466,7 +20456,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "86fe9f5a-1129-4d47-a8d3-bdbe3cf3d427")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR065"
 			(at 351.79 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -20525,7 +20515,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR039")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -20719,7 +20709,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a003fbc-de40-4dfa-83d1-15cd1b3d50d1")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR017"
 			(at 71.12 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -20778,7 +20768,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR010")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -20795,7 +20785,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8a2c48ab-58f9-43ca-b917-ddc619d1e091")
-		(property "Reference" "R20"
+		(property "Reference" "R30"
 			(at 328.93 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20858,7 +20848,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R20")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -20877,7 +20867,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8ad442e2-9ccf-44d3-9ca6-c48afa2a6fd1")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR052"
 			(at 251.46 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -20936,7 +20926,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR038")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -20955,7 +20945,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8c397fbf-80e1-4d10-bffb-abb81cdbc5f4")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR023"
 			(at 111.76 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -21014,7 +21004,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR022")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -21393,7 +21383,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "961d89c5-b722-47d8-a49c-439776202123")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR028"
 			(at 127 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -21452,7 +21442,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR025")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -21469,7 +21459,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "99710fd3-d458-4794-91e7-c87286b871da")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR010"
 			(at 58.42 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -21528,7 +21518,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR011")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -21546,7 +21536,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "99976e65-d8b4-4b4c-b011-68ac453f810e")
-		(property "Reference" "R27"
+		(property "Reference" "R18"
 			(at 168.91 260.35 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21607,7 +21597,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R27")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -21624,7 +21614,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "99c1400a-7ab7-435a-a022-9a64a3a81590")
-		(property "Reference" "R18"
+		(property "Reference" "R28"
 			(at 285.75 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21687,7 +21677,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R18")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -21704,7 +21694,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b768fe2-271c-4332-8f99-52117ce7a08d")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR033"
 			(at 177.8 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -21763,7 +21753,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR030")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -21781,7 +21771,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9bf87fe2-92c1-4227-b786-7f4eaf9e9090")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR020"
 			(at 86.36 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -21840,7 +21830,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR019")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -21859,7 +21849,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9cebc576-4ca7-4f56-a7b9-c4c2ccafe77e")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR044"
 			(at 215.9 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -21918,7 +21908,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR041")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -21936,7 +21926,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9d093b77-f062-4bad-8379-72e85db52374")
-		(property "Reference" "R10"
+		(property "Reference" "R24"
 			(at 217.932 144.145 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21999,7 +21989,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R10")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -22023,7 +22013,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f2cc85a-1416-415f-9d28-fd40699f9009")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR062"
 			(at 335.28 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -22082,7 +22072,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR059")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -22100,7 +22090,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a018f754-9974-4c42-9952-fe00c9f1c334")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR043"
 			(at 209.55 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -22159,7 +22149,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR044")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -22353,7 +22343,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a187db91-355f-4e18-bdce-8687f7355ff5")
-		(property "Reference" "R31"
+		(property "Reference" "R11"
 			(at 78.994 166.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22416,7 +22406,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R31")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -22607,7 +22597,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aa81c832-a406-4abb-b29f-1d4e9911ddd8")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR071"
 			(at 396.24 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -22666,7 +22656,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR068")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -22765,7 +22755,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "acdaefdc-c697-4f8b-b039-8a0c99e47905")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR068"
 			(at 394.97 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -22824,7 +22814,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR069")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -23001,7 +22991,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b31a68af-ab57-49ac-a23a-30273a90cd77")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR054"
 			(at 285.75 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -23060,7 +23050,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR049")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -23078,7 +23068,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b33df40f-6b14-4cf5-a23a-642a77a3aa53")
-		(property "Reference" "R11"
+		(property "Reference" "R19"
 			(at 206.502 164.465 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23141,7 +23131,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R11")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -23243,7 +23233,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b4920c4b-1e3f-4f75-82a6-8de15e46f372")
-		(property "Reference" "R3"
+		(property "Reference" "R6"
 			(at 83.82 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23306,7 +23296,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R3")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -23325,7 +23315,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b6abc114-7e4b-42e0-b052-c5665228f2cb")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR053"
 			(at 285.75 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -23384,7 +23374,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR048")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -23497,7 +23487,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "babe0872-a862-4ffc-9342-fcd30f02f948")
-		(property "Reference" "R29"
+		(property "Reference" "R3"
 			(at 53.34 175.26 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23558,7 +23548,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R29")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -23575,7 +23565,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bc475c40-1478-4d71-a895-d376c07f851b")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR042"
 			(at 209.55 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -23634,7 +23624,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR035")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -23652,7 +23642,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bc90cf8f-f52f-47fc-828c-e209ef8a70a9")
-		(property "Reference" "C7"
+		(property "Reference" "C9"
 			(at 130.556 260.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23715,7 +23705,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "C7")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -23733,7 +23723,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be1393bb-e360-4acf-9b32-dba8de8a14f2")
-		(property "Reference" "JP3"
+		(property "Reference" "JP1"
 			(at 76.2 252.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23795,7 +23785,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "JP3")
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -23812,7 +23802,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "beb2a019-415b-4d7a-9941-8e72147289c1")
-		(property "Reference" "R28"
+		(property "Reference" "R2"
 			(at 53.34 167.64 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23873,7 +23863,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R28")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -23982,7 +23972,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c0558ba3-4df7-491d-a813-1a609a79b3b2")
-		(property "Reference" "R33"
+		(property "Reference" "R13"
 			(at 78.994 171.45 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24045,7 +24035,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R33")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -24141,7 +24131,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c0f054f9-5d1a-499b-ab72-5bd3c781b8d7")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR046"
 			(at 220.98 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -24200,7 +24190,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR043")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -24218,7 +24208,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c419940d-a39d-4f6f-978b-925f6ad4961e")
-		(property "Reference" "R12"
+		(property "Reference" "R25"
 			(at 217.932 201.295 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24281,7 +24271,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R12")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -24305,7 +24295,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c426a15c-3fac-414e-b3c0-87af51f4abe4")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR039"
 			(at 203.2 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -24364,7 +24354,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR034")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -24463,7 +24453,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c72f6629-d30c-478d-8fd7-b05c7e9b3031")
-		(property "Reference" "R17"
+		(property "Reference" "R27"
 			(at 233.68 234.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24526,7 +24516,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R17")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -24544,7 +24534,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c811cb9d-fddc-4397-bced-f6615488d1b1")
-		(property "Reference" "C9"
+		(property "Reference" "C8"
 			(at 123.19 137.1599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24607,7 +24597,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "C9")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -24626,7 +24616,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c8c21461-d8a0-440f-a326-dc8f72ec91d2")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR025"
 			(at 111.76 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -24685,7 +24675,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR024")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -24704,7 +24694,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c906cf57-84e3-4049-b2ce-306c0d94d635")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR015"
 			(at 63.5 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -24763,7 +24753,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR016")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -24781,7 +24771,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca89dab5-d8f9-47f2-b7a3-bf2cec8e04e9")
-		(property "Reference" "#FLG03"
+		(property "Reference" "#FLG04"
 			(at 209.55 271.145 0)
 			(hide yes)
 			(show_name no)
@@ -24841,7 +24831,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#FLG03")
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -24859,7 +24849,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce41a5a2-78ce-47a2-b93c-2e4f381804ff")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR029"
 			(at 132.08 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -24918,7 +24908,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR028")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -25012,7 +25002,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4d8ddd0-0d96-46e7-ade6-ed1a40a35691")
-		(property "Reference" "R22"
+		(property "Reference" "R32"
 			(at 344.678 160.655 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25075,7 +25065,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R22")
+					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -25099,7 +25089,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7312121-09ae-4746-a1cb-b6db7f98cf87")
-		(property "Reference" "R34"
+		(property "Reference" "R14"
 			(at 78.994 173.99 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25162,7 +25152,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R34")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -25180,7 +25170,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d76924d8-77eb-4f68-bda0-c85e5403d440")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR011"
 			(at 58.42 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -25239,7 +25229,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR012")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -25256,7 +25246,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "db1d7150-6680-482f-8106-97eded9fbbc9")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR057"
 			(at 292.1 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -25315,7 +25305,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR050")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -25333,7 +25323,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "dc980eae-ca67-4eca-9178-ce6a4afb25ff")
-		(property "Reference" "R25"
+		(property "Reference" "R5"
 			(at 68.58 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25396,7 +25386,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R25")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -25414,7 +25404,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "defb3951-6470-43f6-987d-df1f9d861474")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR012"
 			(at 60.96 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -25473,7 +25463,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR013")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -25588,7 +25578,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e6d8f2e8-f440-46a0-bb12-21fe3b0f02a1")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR021"
 			(at 86.36 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -25647,7 +25637,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR020")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -25749,7 +25739,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e97e43fa-c1fa-4324-986a-7f08e91e752c")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR037"
 			(at 193.04 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -25808,7 +25798,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR033")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -25826,7 +25816,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eac85368-4ff6-434d-b63c-27d7bd372aff")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR038"
 			(at 196.85 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -25885,7 +25875,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR040")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -25983,7 +25973,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed7c5f49-4b32-41d2-8e14-ec583ac7ced6")
-		(property "Reference" "R13"
+		(property "Reference" "R20"
 			(at 206.502 221.615 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26046,7 +26036,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R13")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -26154,7 +26144,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1f5ac0d-08da-49f0-9588-8515a0de5bd0")
-		(property "Reference" "R21"
+		(property "Reference" "R31"
 			(at 328.93 232.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26217,7 +26207,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R21")
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -26235,7 +26225,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f3319d85-a73c-497a-838f-b933a039093a")
-		(property "Reference" "R26"
+		(property "Reference" "R21"
 			(at 215.9 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26298,7 +26288,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "R26")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -26317,7 +26307,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f456b5e0-9ba4-4eb8-ac7f-1721e9f54c58")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR069"
 			(at 394.97 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -26376,7 +26366,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR070")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -26563,7 +26553,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff5dce5d-18cd-4504-b12b-701a394fe00d")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR056"
 			(at 289.56 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -26622,7 +26612,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7"
-					(reference "#PWR055")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
