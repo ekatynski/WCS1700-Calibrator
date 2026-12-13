@@ -189,7 +189,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7/d1d55932-50d4-4e7e-a52f-43a9df27cae9"
-					(page "5")
+					(page "7")
 				)
 			)
 		)
@@ -245,7 +245,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7/d1d55932-50d4-4e7e-a52f-43a9df27cae9"
-					(page "8")
+					(page "6")
 				)
 			)
 		)
@@ -301,7 +301,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7/d1d55932-50d4-4e7e-a52f-43a9df27cae9"
-					(page "6")
+					(page "5")
 				)
 			)
 		)
@@ -357,7 +357,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7/d1d55932-50d4-4e7e-a52f-43a9df27cae9"
-					(page "3")
+					(page "4")
 				)
 			)
 		)
@@ -413,7 +413,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7/d1d55932-50d4-4e7e-a52f-43a9df27cae9"
-					(page "4")
+					(page "3")
 				)
 			)
 		)
@@ -469,7 +469,7 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7/d1d55932-50d4-4e7e-a52f-43a9df27cae9"
-					(page "7")
+					(page "8")
 				)
 			)
 		)
