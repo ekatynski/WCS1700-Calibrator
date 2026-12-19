@@ -83,6 +83,10 @@ void setup() {
   SPI.begin();
   SPI.beginTransaction(settings);
 
+   // measure gain and offset
+   gain = checkGain();
+   offset = checkOffset();
+
    // report gain and offset
   Serial.println("Gain: " + String(gain) + "\tOffset: " + String(adc.toAnalog(offset)) + " mV");
 
@@ -124,6 +128,11 @@ void loop() {
   // print out the averages for each channel
   for (int i = 0; i < 8; i++) {
     Serial.println("Channel " + String(i) + ":\t" + String(adc.toAnalog(avg[i])) + " mV\t(" + String(avg[i]) + ")");
+  }
+
+  // clear old averages
+  for (int i = 0; i < 8; i++) {
+    avg[i] = 0;
   }
 
   reportCount++;  // increment report counter
