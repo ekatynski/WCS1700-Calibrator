@@ -1,8 +1,16 @@
 # Ignore KiCad backups
 WCS1700_Calibrator-backups/
+*.kicad_sch-bak
+
+# Ignore history files
+.history/
 
 # Ignore gerber files
 gbr/
+
+# Ignore autosave files
+\#auto_saved_files#
+_autosave*
 
 # Ignore KiCad lock files
 *.lck
