@@ -13337,7 +13337,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7K"
+		(property "Value" "50K"
 			(at 125.984 184.404 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15052,7 +15052,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SN74AUC2G08DCUR"
+		(property "Value" "SN74LVC2G80DCUR"
 			(at 273.05 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15647,7 +15647,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7K"
+		(property "Value" "50K"
 			(at 211.074 105.664 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16365,7 +16365,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7K"
+		(property "Value" "50K"
 			(at 211.074 96.774 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18504,7 +18504,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7K"
+		(property "Value" "50K"
 			(at 125.984 87.884 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19453,7 +19453,7 @@
 				)
 			)
 		)
-		(property "Value" "SN74AUC2G08DCUR"
+		(property "Value" "SN74LVC2G80DCUR"
 			(at 255.2811 166.116 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25704,7 +25704,7 @@
 				)
 			)
 		)
-		(property "Value" "SN74AUC2G08DCUR"
+		(property "Value" "SN74LVC2G80DCUR"
 			(at 255.2811 224.282 0)
 			(show_name no)
 			(do_not_autoplace no)
