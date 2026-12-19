@@ -126,6 +126,11 @@ void loop() {
     Serial.println("Channel " + String(i) + ":\t" + String(adc.toAnalog(avg[i])) + " mV\t(" + String(avg[i]) + ")");
   }
 
+  // clear old averages
+  for (int i = 0; i < 8; i++) {
+    avg[i] = 0;
+  }
+
   reportCount++;  // increment report counter
   Serial.println();
   delay(100);
