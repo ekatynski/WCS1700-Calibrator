@@ -2093,7 +2093,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "76707a5b-3495-4b43-8785-c9f59b32d50e")
-		(property "Reference" "TP1"
+		(property "Reference" "TP2"
 			(at 130.81 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2153,27 +2153,27 @@
 		(instances
 			(project "WCS1700_Calibrator"
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7/d1d55932-50d4-4e7e-a52f-43a9df27cae9/5c689594-d0df-4377-907d-4138d9de2741"
-					(reference "TP5")
+					(reference "TP6")
 					(unit 1)
 				)
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7/d1d55932-50d4-4e7e-a52f-43a9df27cae9/6a6b67fe-7796-4022-8fb5-a4a7daec34a6"
-					(reference "TP4")
+					(reference "TP5")
 					(unit 1)
 				)
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7/d1d55932-50d4-4e7e-a52f-43a9df27cae9/a47f27bc-bdae-46b2-ae21-4f1d43650ae7"
-					(reference "TP3")
+					(reference "TP4")
 					(unit 1)
 				)
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7/d1d55932-50d4-4e7e-a52f-43a9df27cae9/a7d68ba5-ff59-4374-8f5b-26dd8a57940c"
-					(reference "TP2")
+					(reference "TP3")
 					(unit 1)
 				)
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7/d1d55932-50d4-4e7e-a52f-43a9df27cae9/c2040358-6328-4a0d-a47e-c7731cd566aa"
-					(reference "TP1")
+					(reference "TP2")
 					(unit 1)
 				)
 				(path "/1f03928c-0f24-4718-b1ed-d2ed2f2fbec7/d1d55932-50d4-4e7e-a52f-43a9df27cae9/ce934ce5-68bd-4af2-989d-02ef914e6177"
-					(reference "TP6")
+					(reference "TP7")
 					(unit 1)
 				)
 			)
