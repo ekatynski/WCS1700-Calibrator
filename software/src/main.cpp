@@ -83,6 +83,10 @@ void setup() {
   SPI.begin();
   SPI.beginTransaction(settings);
 
+   // measure gain and offset
+   gain = checkGain();
+   offset = checkOffset();
+
    // report gain and offset
   Serial.println("Gain: " + String(gain) + "\tOffset: " + String(adc.toAnalog(offset)) + " mV");
 
