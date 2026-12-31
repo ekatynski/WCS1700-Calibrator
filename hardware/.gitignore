@@ -1,6 +1,9 @@
 # Ignore KiCad backups
 WCS1700_Calibrator-backups/
+_restore_backup_*/
 *.kicad_sch-bak
+*.bak
+fp-info-cache
 
 # Ignore history files
 .history/
