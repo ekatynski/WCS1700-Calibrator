@@ -38,31 +38,36 @@ MCP3208::Channel channels[8] = {
 // TODO: Initialize and name second ADC for external Hall Effect Sensor
 MCP3208 adc(ADC_VREF, WCS_CS);
 
-// calculate and current gain coefficient
-float checkGain() {
-  adc.read(channels[gainChannel], data);
-
-  // average the samples collected for each channel
-    for (int i = 0; i < SPLS; i++) {
-      avg[gainChannel] += data[i];
-    }
-  avg[gainChannel] /= SPLS;
-
-  // divide calculated GAIN_REF voltage by actual to determine gain coefficient
-  return float(adc.toAnalog(avg[gainChannel])) / (ADC_VREF / 2);
-}
-
 // calculate and return current voltage offset
 int checkOffset() {
   adc.read(channels[offsetChannel], data);
 
-  // average the samples collected for each channel
-    for (int i = 0; i < SPLS; i++) {
-      avg[offsetChannel] += data[i];
-    }
-  avg[offsetChannel] /= SPLS;
+  // average the samples collected without mutating the measurement avg[] array
+  uint32_t sum = 0;
+  for (int i = 0; i < SPLS; i++) {
+    sum += data[i];
+  }
 
-  return avg[offsetChannel];
+  return int(sum / SPLS);
+}
+
+// calculate and return current gain coefficient (after subtracting offset)
+float checkGain(int currentOffset) {
+  adc.read(channels[gainChannel], data);
+
+  // average the samples collected without mutating the measurement avg[] array
+  uint32_t sum = 0;
+  for (int i = 0; i < SPLS; i++) {
+    sum += data[i];
+  }
+  int32_t correctedRaw = int32_t(sum / SPLS) - currentOffset;
+  if (correctedRaw <= 0) {
+    return 1.0f;
+  }
+
+  // divide measured GAIN_REF voltage by expected (ADC_VREF / 2) to determine gain coefficient
+  float measuredGain = float(adc.toAnalog(uint16_t(correctedRaw))) / (float(ADC_VREF) / 2.0f);
+  return (measuredGain > 0.0f) ? measuredGain : 1.0f;
 }
 
 void setup() {
@@ -83,11 +88,11 @@ void setup() {
   SPI.begin();
   SPI.beginTransaction(settings);
 
-   // measure gain and offset
-   gain = checkGain();
-   offset = checkOffset();
+  // measure offset first, then offset-adjusted gain
+  offset = checkOffset();
+  gain = checkGain(offset);
 
-   // report gain and offset
+  // report gain and offset
   Serial.println("Gain: " + String(gain) + "\tOffset: " + String(adc.toAnalog(offset)) + " mV");
 
   // prepare to report
@@ -98,8 +103,8 @@ void setup() {
 void loop() {
   // check if threshold reached for resetting gain/offset values
   if (reportCount >= errorThreshold) {
-    gain = checkGain();
     offset = checkOffset();
+    gain = checkGain(offset);
     reportCount = 0;
 
     // print out new gain and offset values
@@ -116,18 +121,27 @@ void loop() {
     adc.read(channels[i], data);
     
     // average the samples collected for each channel
+    uint32_t sum = 0;
     for (int j = 0; j < SPLS; j++) {
-      avg[i] += data[j];
+      sum += data[j];
     }
-    avg[i] /= SPLS;
+    int32_t rawAvg = int32_t(sum / SPLS);
   
-    // correct for gain and scale error
-    avg[i] = uint16_t(float(avg[i] - offset) / gain);
+    // correct for offset and gain error, clamped to the 12-bit MCP3208 range [0, 4095]
+    float effectiveGain = (gain > 0.0f) ? gain : 1.0f;
+    float scaled = float(rawAvg - offset) / effectiveGain;
+    if (scaled < 0.0f) {
+      avg[i] = 0;
+    } else if (scaled > 4095.0f) {
+      avg[i] = 4095;
+    } else {
+      avg[i] = int(scaled + 0.5f);
+    }
   }
 
   // print out the averages for each channel
   for (int i = 0; i < 8; i++) {
-    Serial.println("Channel " + String(i) + ":\t" + String(adc.toAnalog(avg[i])) + " mV\t(" + String(avg[i]) + ")");
+    Serial.println("Channel " + String(i) + ":\t" + String(adc.toAnalog(uint16_t(avg[i]))) + " mV\t(" + String(avg[i]) + ")");
   }
 
   // clear old averages
